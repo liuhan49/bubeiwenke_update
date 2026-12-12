@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://api.github.com/repos/liuhan49/bubeiwenke_update/contents/bubei-wenke-1.3.apk",
-  "changelog": "1. 新增考试倒计时智能复习排程：按距考天数与内容量自动选择标准/轻量化/一次性集中学习策略\n2. 每日负载上限保护：新学+复习总量不超限，未排程卡片单独标记\n3. 进度落后时自动动态重排后续日程\n4. 日程看板展示每日卡片编号范围"
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://api.github.com/repos/liuhan49/bubeiwenke_update/contents/bubei-wenke-1.4.apk",
+  "changelog": "1. 距考试少于30天时改用「熟悉 / 不熟」双按钮，不熟卡当天重练，分类以最后一次选择为准\n2. 卡组详情新增「不熟卡片」快捷入口，便于集中回顾薄弱内容\n3. 所有模式的新卡先显示完整内容，点「记住了？去填空」后再进入选词填空\n4. 复习卡保持手动输入与「显示候选词」原交互"
 }
