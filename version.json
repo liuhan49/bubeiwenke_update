@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.7",
-  "apkUrl": "https://api.github.com/repos/liuhan49/bubeiwenke_update/contents/bubei-wenke-1.7.apk",
-  "changelog": "1. 应用正式更名为 Flash\n2. 底栏滑块恢复实时跟手拖动，不再进入按钮区域就提前跳页\n3. 松手时按触点精准命中导航按钮，平滑过渡并停靠到目标位置\n4. 恢复橡皮筋阻尼、惯性速度感知、缓动曲线与果冻回弹效果\n5. 保留点击切换、选中高亮、页面路由与完全不透明导航栏样式\n6. 触摸与鼠标共用统一手势链路，优化动画并发与最终落点精度"
+  "versionCode": 13,
+  "versionName": "1.7.1",
+  "apkUrl": "https://api.github.com/repos/liuhan49/bubeiwenke_update/contents/bubei-wenke-1.7.1.apk",
+  "changelog": "1. 移除资料大标题、小标题、章节重复标题与孤立符号卡片\n2. 启动后自动扫描并处理全部历史卡片，失败项后台退避重试\n3. 新文档入库前逐卡完成 DeepSeek 预处理，未通过校验不入库\n4. 背诵与卡片列表仅展示已完成 DeepSeek 全量校验的卡片\n5. 题干改为自然通顺的语义短句或问题，禁止碎片化考点\n6. 每个空至少两个同类型干扰项，严格校验数字格式、字母序列及中英文术语类型\n7. 多空卡切换时按当前空独立刷新候选词，避免跨空混入其他类型答案"
 }
