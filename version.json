@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://api.github.com/repos/liuhan49/bubeiwenke_update/contents/bubei-wenke-1.4.apk",
-  "changelog": "1. 距考试少于30天时改用「熟悉 / 不熟」双按钮，不熟卡当天重练，分类以最后一次选择为准\n2. 卡组详情新增「不熟卡片」快捷入口，便于集中回顾薄弱内容\n3. 所有模式的新卡先显示完整内容，点「记住了？去填空」后再进入选词填空\n4. 复习卡保持手动输入与「显示候选词」原交互"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://api.github.com/repos/liuhan49/bubeiwenke_update/contents/bubei-wenke-1.5.apk",
+  "changelog": "1. 接入 DeepSeek 语义解析：AI 断句、考点识别、挖空定位、可调换区间与干扰项生成，失败自动回退本地规则\n2. 核对答案时，所有历史挖空位置高亮标注，与普通文字清晰区分\n3. 学习统计凌晨 2:00 前记录归入前一天，跨天熬夜不再拆账\n4. 通知文案与首页进度口径统一，测试通知明确标注，避免误认\n5. 首次学习页切换三种模式保留内容状态，并加入滑动过渡动画\n6. 新增主题颜色自定义（墨绿/深海蓝/赭石棕/黛紫），全局统一换色\n7. 设置页移除白名单与“数据只存本机，无账号”描述，版本号同步 1.5"
 }
