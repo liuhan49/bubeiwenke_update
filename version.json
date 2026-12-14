@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "1.7.1",
-  "apkUrl": "https://api.github.com/repos/liuhan49/bubeiwenke_update/contents/bubei-wenke-1.7.1.apk",
-  "changelog": "1. 移除资料大标题、小标题、章节重复标题与孤立符号卡片\n2. 启动后自动扫描并处理全部历史卡片，失败项后台退避重试\n3. 新文档入库前逐卡完成 DeepSeek 预处理，未通过校验不入库\n4. 背诵与卡片列表仅展示已完成 DeepSeek 全量校验的卡片\n5. 题干改为自然通顺的语义短句或问题，禁止碎片化考点\n6. 每个空至少两个同类型干扰项，严格校验数字格式、字母序列及中英文术语类型\n7. 多空卡切换时按当前空独立刷新候选词，避免跨空混入其他类型答案"
+  "versionCode": 14,
+  "versionName": "1.7.2",
+  "apkUrl": "https://api.github.com/repos/liuhan49/bubeiwenke_update/contents/bubei-wenke-1.7.2.apk",
+  "changelog": "1. 修复 DeepSeek 模型名无效导致所有请求 400、卡片永久停在“预处理中”的问题\n2. 卡片列表与背诵页直接显示具体失败原因（Key 无效、余额不足、网络异常等）\n3. 预处理失败时进入页面自动补跑并按轮重试，处理完成后列表自动刷新\n4. 干扰项改为可选项：没有合适的同类项时保留挖空、不强行配置，绝不跨类型补足\n5. 数字与字母类干扰项按同一模板确定性补齐，严格保证类型与格式一致\n6. 接口完全不可用时启用带标注的本地兜底，避免整批卡片无法查看\n7. 补充模型名、真实返回体与选项类型的回归测试"
 }
